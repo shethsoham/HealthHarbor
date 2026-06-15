@@ -1,5 +1,6 @@
 import React, { Component } from "react";
 import { NavLink } from "react-router-dom";
+import { getQuoteOfTheDay } from "../Utility/quotes";
 
 class Home extends Component {
   render() {
@@ -11,6 +12,10 @@ class Home extends Component {
           services you utilize. Your pod is a centralized location for all of
           your wellness information.
         </p>
+        <div className="dailyQuoteCard">
+          <h3>💡 Quote of the Day</h3>
+          <p>"{getQuoteOfTheDay()}"</p>
+        </div>
         <section className="cardRow">
           <NavLink to="/physicalfitness">
             <div className="card">

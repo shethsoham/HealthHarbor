@@ -179,3 +179,25 @@ font-family: 'Poppins', sans-serif;
     border-radius: 5px;
   }
   
+  .dailyQuoteCard {
+  background-color: #ffffff;
+  border-left: 6px solid #007D7C;
+  border-radius: 10px;
+  margin: 25px 20px;
+  padding: 20px;
+  max-width: 900px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.dailyQuoteCard h3 {
+  color: #0C2E4C;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.dailyQuoteCard p {
+  color: #333333;
+  font-size: 18px;
+  font-style: italic;
+  margin-bottom: 0;
+}
